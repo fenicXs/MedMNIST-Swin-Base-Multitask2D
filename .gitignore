@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.log
+runs/
+configs/generated/
+data/
+.DS_Store

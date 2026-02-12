@@ -1,0 +1,10 @@
+torch
+torchvision
+timm>=0.9.16
+medmnist>=2.2.0
+numpy
+pyyaml
+scikit-learn
+tqdm
+rich
+tensorboard
